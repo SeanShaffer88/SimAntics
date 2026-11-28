@@ -81,3 +81,24 @@ Plays a colony at 10x and fails if any ant or brood item ends up inside solid so
 ## Android
 
 `export_presets.cfg` builds an arm64 APK. `tools/build_release.ps1` signs a release build with your own keystore; the script's header explains the one-time setup.
+
+## Local command-line automation
+
+From the DevTools checkout, use the shared Godot test harness (guide: ai_tools/tools/godot-test-harness/README.md) for a JSON result and meaningful exit status. Use the Godot executable that matches this project. Run an import first on a fresh checkout.
+
+```powershell
+$godot = 'C:\Godot\Godot.exe'
+python -m ai_tools godot-test-harness ../SimAntics --inspect
+python -m ai_tools godot-test-harness ../SimAntics --godot $godot --allow-project-code --test-script tools/tests/test_nest_generator.gd
+```
+
+See the harness guide for import, inspection, additional tests and exports. Headless checks do not verify visuals or phone performance.
+
+
+### Preview a colony layout without a save
+
+From DevTools, choose a colony seed (1-2147483647) and how many nest expansions to try (0-10). The real nest generator reports the species, entrance and chamber counts, and chamber roles. This is a layout preview, not a simulation of live ants, and it does not load or write a colony.
+
+```powershell
+python -m ai_tools godot-test-harness ../SimAntics --godot $godot --allow-project-code --test-script tools/preview_nest.gd --json-result --user-arg=3 --user-arg=4
+```
