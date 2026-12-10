@@ -1,5 +1,14 @@
 # SimAntics
 
+Watch an ant colony dig, forage, and grow in a quiet Android ant-farm simulation.
+
+The available APK is a test build for manual installation. It is not a Play Store release.
+
+[Downloads](https://github.com/SeanShaffer88/SimAntics/releases)
+
+<details>
+<summary>Full guide and reference</summary>
+
 A passive, observational ant-farm simulation for Android, built in Godot 4.7.2 (GDScript, Compatibility renderer, 1280x720 landscape). There is nothing to win or lose: you watch a self-sustaining colony live.
 
 **Download:** the latest APK is on the [Releases page](https://github.com/SeanShaffer88/SimAntics/releases/latest).
@@ -102,3 +111,5 @@ From DevTools, choose a colony seed (1-2147483647) and how many nest expansions 
 ```powershell
 python -m ai_tools godot-test-harness ../SimAntics --godot $godot --allow-project-code --test-script tools/preview_nest.gd --json-result --user-arg=3 --user-arg=4
 ```
+
+</details>
