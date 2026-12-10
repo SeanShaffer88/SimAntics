@@ -2,12 +2,18 @@
 
 Watch an ant colony dig, forage, and grow in a quiet Android ant-farm simulation.
 
+**On this page:** [Start here](#start-here) · [Guide](#help-and-reference)
+
+## Start here
+
 The available APK is a test build for manual installation. It is not a Play Store release.
 
 [Downloads](https://github.com/SeanShaffer88/SimAntics/releases)
 
+## Help and reference
+
 <details>
-<summary>Full guide and reference</summary>
+<summary>Usage and troubleshooting</summary>
 
 A passive, observational ant-farm simulation for Android, built in Godot 4.7.2 (GDScript, Compatibility renderer, 1280x720 landscape). There is nothing to win or lose: you watch a self-sustaining colony live.
 
@@ -73,20 +79,6 @@ Developer launch options (after `--`):
 - `--colony-seed=123` previews a specific colony without touching your saved one.
 - `--mature` opens the whole nest at once instead of starting from a founding queen.
 
-## Tests
-
-```
-godot --headless --path . -s res://tools/tests/test_nest_generator.gd
-```
-
-These check 300 seeds: every chamber is reachable, no chambers overlap, every node stays inside the frame, the chamber roles are valid, and the same seed always gives the same nest.
-
-```
-godot --headless --path . -s res://tools/tests/test_inside_nest.gd -- --colony-seed=3
-```
-
-Plays a colony at 10x and fails if any ant or brood item ends up inside solid soil.
-
 ## Android
 
 `export_presets.cfg` builds an arm64 APK. `tools/build_release.ps1` signs a release build with your own keystore; the script's header explains the one-time setup.
@@ -111,5 +103,24 @@ From DevTools, choose a colony seed (1-2147483647) and how many nest expansions 
 ```powershell
 python -m ai_tools godot-test-harness ../SimAntics --godot $godot --allow-project-code --test-script tools/preview_nest.gd --json-result --user-arg=3 --user-arg=4
 ```
+
+</details>
+
+<details>
+<summary>Build, tests and automation</summary>
+
+## Tests
+
+```
+godot --headless --path . -s res://tools/tests/test_nest_generator.gd
+```
+
+These check 300 seeds: every chamber is reachable, no chambers overlap, every node stays inside the frame, the chamber roles are valid, and the same seed always gives the same nest.
+
+```
+godot --headless --path . -s res://tools/tests/test_inside_nest.gd -- --colony-seed=3
+```
+
+Plays a colony at 10x and fails if any ant or brood item ends up inside solid soil.
 
 </details>
