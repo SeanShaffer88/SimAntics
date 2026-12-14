@@ -2,7 +2,7 @@
 
 Watch an ant colony dig, forage, and grow in a quiet Android ant-farm simulation.
 
-**On this page:** [Start here](#start-here) · [Guide](#help-and-reference)
+**On this page:** [Start here](#start-here) · [Screenshots](#screenshots) · [Guide](#help-and-reference)
 
 ## Start here
 
@@ -10,14 +10,24 @@ The available APK is a test build for manual installation. It is not a Play Stor
 
 [Downloads](https://github.com/SeanShaffer88/SimAntics/releases)
 
-## Help and reference
+## Screenshots
+
+![Black garden ants in a tunnel that leads to the queen and brood](docs/screenshots/android-nest-closeup.png)
+
+A close view of the nest in the v0.2.0 test build. The three new screenshots come from an Android emulator.
 
 <details>
-<summary>Usage and troubleshooting</summary>
+<summary>More screenshots</summary>
 
-A passive, observational ant-farm simulation for Android, built in Godot 4.7.2 (GDScript, Compatibility renderer, 1280x720 landscape). There is nothing to win or lose: you watch a self-sustaining colony live.
+![The full colony view shows the surface, soil layers, and food controls](docs/screenshots/android-colony-view.png)
 
-**Download:** the latest APK is on the [Releases page](https://github.com/SeanShaffer88/SimAntics/releases/latest).
+**Colony view:** See the nest entrance, the first chamber, and the food controls.
+
+![The colony panel shows workers, brood, temperature, and field notes](docs/screenshots/android-colony-panel.png)
+
+**Colony panel:** See the worker count, brood, temperature, and field notes.
+
+**Earlier screenshots**
 
 ![A mature Red Harvester Ant colony: winding galleries from three mound entrances, chambers of brood and seed stores, and creatures living in the soil](docs/screenshots/nest.jpg)
 
@@ -27,6 +37,17 @@ A passive, observational ant-farm simulation for Android, built in Godot 4.7.2 (
 | Zoomed in: workers on the walls and brood in the chambers | A long downpour floods the deepest chambers |
 | ![A wireworm, a moth pupa and a scarab grub in their soil cells, waiting to be dug into](docs/screenshots/soil_life.jpg) | |
 | Grubs, pupae and wireworms in the soil, waiting to be dug into | |
+
+</details>
+
+## Help and reference
+
+<details>
+<summary>Usage and troubleshooting</summary>
+
+A passive, observational ant-farm simulation for Android, built in Godot 4.7.2 (GDScript, Compatibility renderer, 1280x720 landscape). There is nothing to win or lose: you watch a self-sustaining colony live.
+
+**Download:** the latest APK is on the [Releases page](https://github.com/SeanShaffer88/SimAntics/releases/latest).
 
 ## What's in it
 
